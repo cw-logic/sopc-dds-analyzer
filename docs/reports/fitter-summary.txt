@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Aug 21 20:17:01 2026
+Quartus II 64-Bit Version : 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+Revision Name : sopc_dds
+Top-level Entity Name : dds_sopc_top
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 3,754 / 114,480 ( 3 % )
+    Total combinational functions : 3,099 / 114,480 ( 3 % )
+    Dedicated logic registers : 2,537 / 114,480 ( 2 % )
+Total registers : 2537
+Total pins : 43 / 529 ( 8 % )
+Total virtual pins : 0
+Total memory bits : 1,890,304 / 3,981,312 ( 47 % )
+Embedded Multiplier 9-bit elements : 10 / 532 ( 2 % )
+Total PLLs : 0 / 4 ( 0 % )

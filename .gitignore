@@ -1,0 +1,37 @@
+# Quartus / Qsys generated caches & build outputs
+db/
+incremental_db/
+output_files/
+*.qws
+.qsys_edit/
+*.rpt
+*_generation*.rpt
+nios_dds.sopcinfo
+nios_dds.html
+nios_dds.bsf
+nios_dds.cmp
+**/synthesis/
+*.stp
+*.sof
+*.jic
+
+# Nios II EDS generated BSP / build objects
+nios_eclipse/
+**/mcu_code_bsp/
+obj/
+*.elf
+*.map
+*.objdump
+.force_relink
+
+# Backup / editor / OS temp files
+*~
+*.bak
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Large media (distributed via GitHub Releases)
+*.mp4

@@ -1,0 +1,146 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2013 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus II 64-Bit
+# Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+# Date created = 14:58:23  August 16, 2026
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		sopc_dds_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus II software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name TOP_LEVEL_ENTITY dds_sopc_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "14:58:23  AUGUST 16, 2026"
+set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name DEVICE_FILTER_PACKAGE FBGA
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 780
+set_global_assignment -name DEVICE_FILTER_SPEED_GRADE 7
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_location_assignment PIN_Y2 -to clk
+set_location_assignment PIN_E10 -to uart_rxd
+set_location_assignment PIN_D9 -to uart_txd
+set_location_assignment PIN_M5 -to lcd_dataline[7]
+set_location_assignment PIN_M3 -to lcd_dataline[6]
+set_location_assignment PIN_K2 -to lcd_dataline[5]
+set_location_assignment PIN_K1 -to lcd_dataline[4]
+set_location_assignment PIN_K7 -to lcd_dataline[3]
+set_location_assignment PIN_L2 -to lcd_dataline[2]
+set_location_assignment PIN_L1 -to lcd_dataline[1]
+set_location_assignment PIN_L3 -to lcd_dataline[0]
+set_location_assignment PIN_L4 -to lcd_en
+set_location_assignment PIN_M1 -to lcd_rw
+set_location_assignment PIN_M2 -to lcd_rs
+set_location_assignment PIN_L5 -to lcd_on
+set_location_assignment PIN_L6 -to lcd_blon
+set_location_assignment PIN_M21 -to key[1]
+set_location_assignment PIN_N21 -to key[2]
+set_location_assignment PIN_R24 -to key[3]
+set_location_assignment PIN_M23 -to key[0]
+set_location_assignment PIN_AB22 -to dac_clk
+set_location_assignment PIN_AB21 -to dac_wave_data[9]
+set_location_assignment PIN_Y17 -to dac_wave_data[8]
+set_location_assignment PIN_AC21 -to dac_wave_data[7]
+set_location_assignment PIN_Y16 -to dac_wave_data[6]
+set_location_assignment PIN_AD21 -to dac_wave_data[5]
+set_location_assignment PIN_AE16 -to dac_wave_data[4]
+set_location_assignment PIN_AD15 -to dac_wave_data[3]
+set_location_assignment PIN_AE15 -to dac_wave_data[2]
+set_location_assignment PIN_AC19 -to dac_wave_data[1]
+set_location_assignment PIN_AF16 -to dac_wave_data[0]
+set_location_assignment PIN_AG26 -to adc_oe
+set_location_assignment PIN_AH23 -to adc_clk
+set_location_assignment PIN_AE20 -to adc_signal_data[9]
+set_location_assignment PIN_AG23 -to adc_signal_data[8]
+set_location_assignment PIN_AH22 -to adc_signal_data[7]
+set_location_assignment PIN_AF26 -to adc_signal_data[6]
+set_location_assignment PIN_AG22 -to adc_signal_data[5]
+set_location_assignment PIN_AE24 -to adc_signal_data[4]
+set_location_assignment PIN_AH25 -to adc_signal_data[3]
+set_location_assignment PIN_AE25 -to adc_signal_data[2]
+set_location_assignment PIN_AG25 -to adc_signal_data[1]
+set_location_assignment PIN_AD25 -to adc_signal_data[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_oe
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_signal_data[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to dac_wave_data[0]
+set_global_assignment -name HEX_FILE src/sine_lut_1024_q15.hex
+set_global_assignment -name VERILOG_FILE src/dft_single_bin.v
+set_global_assignment -name VERILOG_FILE src/dft_avalon.v
+set_global_assignment -name VERILOG_FILE src/sync_rom.v
+set_global_assignment -name VERILOG_FILE src/square_gen.v
+set_global_assignment -name VERILOG_FILE src/sample_offset_to_signed.v
+set_global_assignment -name VERILOG_FILE src/fft_engine_radix2.v
+set_global_assignment -name VERILOG_FILE src/fft_avalon.v
+set_global_assignment -name HEX_FILE src/twiddle_rom_1024_q15.hex
+set_global_assignment -name HEX_FILE src/hanning_win_1024_q15.hex
+set_global_assignment -name VERILOG_FILE src/adc_parallel_capture.v
+set_global_assignment -name VERILOG_FILE src/dac_parallel_driver.v
+set_global_assignment -name VERILOG_FILE src/sig_sync.v
+set_global_assignment -name VERILOG_FILE src/edge_detect.v
+set_global_assignment -name VERILOG_FILE src/dds_sine_rom.v
+set_global_assignment -name VERILOG_FILE src/dds_phase_accumulator.v
+set_global_assignment -name VERILOG_FILE src/dds_core.v
+set_global_assignment -name VERILOG_FILE src/dds_amp_scale.v
+set_global_assignment -name VERILOG_FILE src/dds_avalon.v
+set_global_assignment -name HEX_FILE src/dds_sine_rom_1024x12.hex
+set_global_assignment -name QIP_FILE nios_dds/nios_dds/synthesis/nios_dds.qip
+set_global_assignment -name VERILOG_FILE src/dds_sopc_top.v
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
